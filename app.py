@@ -53,7 +53,7 @@ def main():
 
         st.divider()
         st.markdown(
-            "**Stack:** Weaviate Cloud · BAAI/bge-base-en-v1.5 · "
+            "**Stack:** Qdrant Cloud · BAAI/bge-base-en-v1.5 · "
             "cross-encoder/ms-marco-MiniLM-L-6-v2 · Qwen2.5-7B-Instruct "
             "(via HF Inference API)"
         )
