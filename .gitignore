@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files
+data/raw/IT-Security-Policy.pdf
+data/raw/Sample-Employee-Handbook.pdf
